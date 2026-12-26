@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/css.css" />
+    <!--linking the google font 'Poppins'-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;600;700&display=swap"
+      rel="stylesheet" />
+    <!--linking the icons-->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.2/css/fontawesome.min.css" />
+    <!--name of the page on teh top of the webpage-->
+    <title>Contact Us</title>
+    <style></style>
+  </head>
+  <body>
+    <header>
+      <!--nav bar plus the logo in the top left corner-->
+      <section class="sub-header">
+        <nav>
+          <a href="index.html"> <img src="images/treaty-one-logo.png" /></a>
+          <div class="nav-links">
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="what-we-offer.html">What We Offer</a></li>
+              <li><a href="mix-use-village.html">Mix-Use Village</a></li>
+              <li><a href="community-spaces.html">Community Spaces</a></li>
+              <li><a href="contact-us.html">Contact Us</a></li>
+            </ul>
+          </div>
+        </nav>
+        <!--text in teh middle of the page, maily just the heading-->
+        <h1>Contact Us</h1>
+      </section>
+    </header>
+    <main>
+      <!--Conact Us-->
+      <!--naawi-oodena's contact info: address, phone, email-->
+      <section class="contact-us">
+        <div class="row">
+          <div class="contact-col" id="contactInfo">
+            <div>
+              <i class="fa fa-home"></i>
+              <span>
+                <h5>577-689 Rte 90, Winnipeg, MB</h5>
+                <p>Winnipeg, Manitoba, Canada</p>
+              </span>
+            </div>
+            <div>
+              <i class="fa fa-phone"></i>
+              <span>
+                <h5>+1 012-345-6789</h5>
+                <p>Monday-Sunday, 8AM - 6PM</p>
+              </span>
+            </div>
+            <div>
+              <i class="fa fa-envelope-o"></i>
+              <span>
+                <h5>naawi-oodena@naawi-oodena.com</h5>
+                <p>Contact us if you have any questions</p>
+              </span>
+            </div>
+          </div>
+
+          <!--form to leave you info and a message for us to respond-->
+          <div class="contact-col">
+            <form>
+              <fieldset>
+                <legend>Contact Us</legend>
+                <label for="fname">First Name</label>
+                <input
+                  type="text"
+                  id="fname"
+                  name="firstname"
+                  placeholder="First Name"
+                  required />
+
+                <label for="lname">Last Name</label>
+                <input
+                  type="text"
+                  id="lname"
+                  name="lastname"
+                  placeholder="Second Name"
+                  required />
+
+                <label for="email">Email</label>
+                <input
+                  type="text"
+                  id="email"
+                  name="email"
+                  placeholder="Email"
+                  required />
+
+                <label for="subject">Subject</label>
+                <textarea
+                  id="subject"
+                  name="subject"
+                  style="height: 170px"></textarea>
+
+                <button type="submit" class="sub-btn">Submit</button>
+              </fieldset>
+            </form>
+          </div>
+        </div>
+      </section>
+      <!--the map of the location-->
+      <section class="location">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d10289.303044821758!2d-97.2172318!3d49.8551251!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x52ea74ecea5e2dd7%3A0xf648faba00a6e5ae!2s577-689%20Rte%2090%2C%20Winnipeg%2C%20MB!5e0!3m2!1sen!2sca!4v1703575741662!5m2!1sen!2sca"
+          width="800"
+          height="600"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </section>
+    </main>
+    <!--footer-->
+    <section class="footer">
+      <h4>About Us</h4>
+      <p>
+        Encourage the use of native plants, local materials, and natural<br />
+        elements, in all open space design.
+      </p>
+      <div>
+        <!--essentially those links would be to the Naawi-Oodena's social media pages-->
+        <a href="https://www.facebook.com/" target="_blank">
+          <img
+            src="images/facebook-removebg-preview.png"
+            alt="Facebook Button Image"
+            width="50px"
+            height="50px" />
+        </a>
+        <a href="https://www.instagram.com/" target="_blank">
+          <img
+            src="images/insta-removebg-preview.png"
+            alt="Instagram Button Image"
+            width="50px"
+            height="50px" />
+        </a>
+        <a href="https://twitter.com/?lang=en" target="_blank">
+          <img
+            src="images/twitter-removebg-preview.png"
+            alt="Twitter Button Image"
+            width="50px"
+            height="50px" />
+        </a>
+      </div>
+      <!--copyright-->
+      <p>&copy; 2035 Naawi-Oodena</p>
+    </section>
+  </body>
+</html>
