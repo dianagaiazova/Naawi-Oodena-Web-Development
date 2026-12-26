@@ -1,10 +1,10 @@
-# Naawi-Oodena | Web Development Capstone
+# Naawi-Oodena | Web Development Project
 
 ## Overview
 
 Completed in December 2023 as part of my Computer Science 40S coursework at Pembina Trails Early College (PTEC).
 
-Working from a brief presented by an external representative, I designed and developed a website showcasing Naawi-Oodena's master plan, community spaces, and residential and commercial development opportunities.
+Designed and developed a five-page website showcasing Naawi-Oodena, an Indigenous-led urban development initiative in Winnipeg. The website presents its master plan, community spaces, guiding principles, and residential and commercial development opportunities.
 
 ## Features
 
@@ -26,8 +26,6 @@ Download the repository and open `index.html` in your browser.
 ## Project Reference
 
 [Treaty One | Naawi-Oodena](https://treaty1.ca/naawi-oodena/)
-
----
 
 **Developed by Diana Gaiazova | December 2023**
 
